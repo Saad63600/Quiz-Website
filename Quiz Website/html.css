@@ -1,0 +1,42 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+body h1 {
+    font-size: 5rem;
+    font-weight: 900;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+body div {
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body div i {
+    font-size: 6rem;
+    color: white;
+
+}
+
+body button {
+    border: none;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+* {
+    background-image: url("data:image/webp;base64,UklGRvABAABXRUJQVlA4IOQBAADwHACdASqIAeoAPp1OpU4lpKOjIHgIGLATiWlu4XYBHdVwQx3A1gaBn6fuc99J9CsCcIvLANdTe6hssA11N7qGywDXU3uobLANdTe6hssA11N7qGywDXU3uobLANdTe6hssA11N7qGywDXU3uobLANdTe6hssA09sEBUc9I5NKVkI9Te6hssA11N6UCNmE6rR3Eg9MZYGxFSZzdQqReWAa6m91DZSFyIfwRxdW6m91DZYBrqb3UNlgGupvdQ2WAa6m91DZYBrqb3UNlgGupvdQ2WAa6m91DZYBrqb3UNlgGupvdQ2WAa6m91DZYBrqWgAA/v+WBAAAAABuCcTXXZMKWfWJ/RYnlG4QX2aTLF8TvViD887DVPmBzSHySLs7HVn68T7jsr+Oe9a3DT+fs4iHvYyljh2jkJahMVc4I4wQH1WjOaj6/CgPy9hGnEwstyl1riYF24JZaEXdwKeDKCinSb0f6xLgUFqBsRQpu8f39+7qg7iIRkpDo68GL+tBI+pCWyZc4lO/0JopNicTokX334tBDj5+2gjH2UT4INeNjeCkcVfLIG4LQp5qjLPnFG4LpjXLNHt9R8gxxq72mRS2dCMfOI5lpQe+c7tfTvGY33V18KPO3OXGuzugpnGAAAAAAAAA");
+    font-family: display;
+}

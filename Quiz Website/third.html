@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Third Question</title>
+    <link rel="stylesheet" href="first.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <style>
+        .answers {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        body button {
+            border-radius: 45px;
+            height: 60px;
+            width: 500px;
+            cursor: pointer;
+            font-size: 2rem;
+        }
+
+        body h1 {
+            font-size: 3rem;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body #next {
+            margin-top: 2rem;
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 45px;
+            cursor: pointer;
+        }
+
+        ;
+    </style>
+    <h1>3. Which HTML tag is used to define an internal style sheet?</h1>
+    <div class="answers">
+        <button id="option1"></button>
+        <button id="option2"></button>
+        <button id="option3"></button>
+        <button id="option4"></button>
+    </div>
+    <form action="css.html">
+        <button id="next">Next Question <i class="ri-arrow-right-circle-fill"></i></button>
+    </form>
+    <script>
+        document.getElementById("option1").innerText = "<css>";
+        document.getElementById("option2").innerText = "<style>";
+        document.getElementById("option3").innerText = "<script>";
+        document.getElementById("option4").innerText = "<link>";
+        document.getElementById("next").disabled = true;
+
+
+        let correct = document.getElementById("option2");
+        correct.addEventListener("click", () => {
+            correct.style.backgroundColor = "lightGreen"
+            answer1.disabled = true;
+            answer3.disabled = true;
+            answer4.disabled = true;
+            document.getElementById("next").disabled = false;
+        })
+        let answer1 = document.getElementById("option1");
+        answer1.addEventListener("click", () => {
+            answer1.style.backgroundColor = "red"
+            correct.disabled = true;
+            answer3.disabled = true;
+            answer4.disabled = true;
+            document.getElementById("next").disabled = false;
+        })
+        let answer3 = document.getElementById("option3");
+        answer3.addEventListener("click", () => {
+            answer3.style.backgroundColor = "red"
+            correct.disabled = true;
+            answer1.disabled = true;
+            answer4.disabled = true;
+            document.getElementById("next").disabled = false;
+        })
+        let answer4 = document.getElementById("option4");
+        answer4.addEventListener("click", () => {
+            answer4.style.backgroundColor = "red"
+            correct.disabled = true;
+            answer1.disabled = true;
+            answer3.disabled = true;
+            document.getElementById("next").disabled = false;
+        })
+    </script>
+</body>
+
+</html>

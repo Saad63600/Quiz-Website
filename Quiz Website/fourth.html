@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fourth Question</title>
+    <link rel="stylesheet" href="first.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <style>
+        .answers {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        body button {
+            border-radius: 45px;
+            height: 60px;
+            width: 500px;
+            cursor: pointer;
+            font-size: 2rem;
+        }
+
+        body h1 {
+            font-size: 3rem;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body #next {
+            margin-top: 2rem;
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 45px;
+            cursor: pointer;
+        }
+
+        ;
+    </style>
+    <h1>4.
+        The full form of CSS is</h1>
+    <div class="answers">
+        <button id="option1">Cascading Style Sheets</button>
+        <button id="option2">Coloured Special Sheets</button>
+        <button id="option3">Colour and Style Sheets</button>
+        <button id="option4">None of the above</button>
+    </div>
+    <form action="fifth.html">
+        <button id="next">Next Question <i class="ri-arrow-right-circle-fill"></i></button>
+    </form>
+    <script>
+        document.getElementById("next").disabled = true;
+        let option1 = document.getElementById("option1");
+        option1.addEventListener("click", () => {
+            option1.style.backgroundColor = "lightGreen"
+            option2.disabled = true;
+            option3.disabled = true;
+            option4.disabled = true;
+            document.getElementById("next").disabled = false;
+        })
+        let option2 = document.getElementById("option2");
+        option2.addEventListener("click", () => {
+            option2.style.backgroundColor = "Red"
+            option1.disabled = true;
+            option3.disabled = true;
+            option4.disabled = true;
+
+            document.getElementById("next").disabled = false;
+        })
+        let option3 = document.getElementById("option3");
+        option3.addEventListener("click", () => {
+            option3.style.backgroundColor = "Red"
+            option1.disabled = true;
+            option2.disabled = true;
+            option4.disabled = true;
+            document.getElementById("next").disabled = false;
+        })
+        let option4 = document.getElementById("option4");
+        option4.addEventListener("click", () => {
+            option4.style.backgroundColor = "Red"
+            option1.disabled = true;
+            option3.disabled = true;
+            option2.disabled = true;
+            document.getElementById("next").disabled = false;
+        })
+    </script>
+</body>
+
+</html>
